@@ -7,7 +7,8 @@ A program entry for the make.fun bounty
 
 > Bitcoin closes at $43,750 on Dec 6, 2026: after the $3.7B liquidation flush to the $41,034 low, buyers defend $42,000 and forced selling exhausts into the close.
 
-One exact price, one sentence of reasoning. The target is the Binance
+One exact price, one sentence of reasoning. The entry text is 161
+characters on a single line. The target is the Binance
 BTC/USDT daily close at 00:00 UTC on 2026-12-07 — the Dec 6, 2026
 daily close, the day after the entry deadline.
 
